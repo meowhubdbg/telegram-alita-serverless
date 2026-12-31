@@ -1,0 +1,11 @@
+{
+  "name": "telegram-alita-serverless",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Alita-style Telegram group management bot on Telegram Serverless (Hebrew UI, 194 commands) + MD fun/tools suite + anonymous relay",
+  "type": "module",
+  "scripts": {
+    "test": "node test/run.mjs"
+  },
+  "license": "MIT"
+}
