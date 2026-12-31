@@ -1,0 +1,7 @@
+{
+  // Hourly sweep: recurring messages, weekly digest, nightmode,
+  // warn expiry, permapin. Cron is UTC.
+  "schedules": {
+    "alita-hourly": { "task": "alitaHourly", "cron": "7 * * * *" }
+  }
+}
